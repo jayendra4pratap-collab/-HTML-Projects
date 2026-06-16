@@ -1,0 +1,213 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #141414;
+    color: white;
+}
+.navbar{
+    height: 68px;
+   
+    padding: 0px  46.07px;
+    display: flex;
+   
+}
+
+h2{
+    color: #E50914;
+    font-family: 'Font Name', sans-serif;
+    display: flex;
+    align-items: center;
+    margin-left: 15px;
+    margin-right: 25px;
+    
+}
+.navbar-option{
+    display: flex;
+    align-items: center;
+   
+}
+.nav-links{
+
+    display: flex;
+    list-style: none;
+}
+a{
+
+    display: flex;
+    cursor: pointer;
+    font-family:  Helvetica, sans-serif;
+    font-size: 11.75px;
+    margin: 10px;
+    white-space: nowrap;
+}
+
+.navbar a:hover {
+   
+    color: grey; 
+}
+
+.navbar-right{
+    display:flex;
+    margin-left: 500px ;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    cursor: pointer;
+}
+
+.navbar-right i{
+    font-size: 24px;
+}
+
+
+
+
+.box-image{
+    
+    height: 176px;
+    width: 414px;
+    background-size: cover;
+    background-position: center;
+   
+}
+
+p{
+    margin-top: 250px;
+}
+
+.buttons{
+    display: flex;
+    gap: 15px;
+    margin-top: 15px;
+    justify-content: space-evenly;
+
+}
+.button{
+    height: 39px;
+    width: 117px;
+    background-color: grey;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    
+    
+
+}
+.moviesBox{
+   
+    height: 178px;
+    margin-left: 39px;
+    display: flex;
+    flex-direction: column;
+}
+.boxes{
+    
+    display: flex;
+    scrollbar-width: none;
+    overflow: auto;
+
+}
+.box
+{
+    height: 125px;
+    width: 209px;
+    background-color: grey;
+    margin-right: 5px;
+    flex-shrink: 0;
+    background-size: cover;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+.box:hover{
+    transform: scale(1.2);
+   
+}
+
+.footer-box{
+    height: 170px;
+  
+    display: flex;
+    margin-left: 45px;
+    flex-direction: column;
+}
+.logo-box{
+    font-size: 30px;
+    margin: 15px;
+    display: flex;
+    justify-content: center;
+
+}
+.logo-box i{
+    margin-right: 20px;
+   
+   
+}
+
+
+.footer-description{
+    display: flex;
+    justify-content: space-evenly;
+   
+}
+.footer-description li{
+    font-size: 15px;
+    
+}
+.footer-box span{
+    margin-top: 15px;
+    display: flex;
+    justify-content: center;
+}
+
+
+
+
+
+
+
+
+
+
+.picture::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(
+        to top,
+        #141414 10%,
+        transparent 60%,
+        #141414 100%
+    );
+}
+.picture{
+
+    height: 70vh;            
+    width: 100%;
+    background-image: url('homecoming-spiderMan.jpeg');
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    display: flex;
+    align-items: center;
+    padding-left: 60px;
+  
+}
+.hero-content {
+    position: relative;   
+    max-width: 500px;
+}
+
+.hero-content p {
+    margin-top: 200px;
+    font-size: 18px;
+    line-height: 1.4;
+}

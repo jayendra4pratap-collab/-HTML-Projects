@@ -1,0 +1,76 @@
+
+#outer{
+    padding: 5px;
+    border-style: solid;
+    height: 270px;
+    width: 100px;
+    background-color: lightblue;
+    border-bottom-left-radius: 30px;
+    border-bottom-right-radius: 30px;
+}
+#red{
+    
+    margin: 5px auto;
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    border-style: solid;
+    color: darkred;
+    background-color: darkred;
+    
+}
+#green{
+    margin: 5px auto;
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    border-style: solid;
+    color: green;
+    background-color: green;
+    
+}
+#yellow{
+    margin:5px auto;
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    border-style: solid;
+    color: #C9A000;
+    background-color:#C9A000;
+    
+}
+#greenInside{
+    margin: 1px auto;
+    width: 65px;
+    height: 65px;
+    border-radius: 50%;
+    border-style: solid;
+    color: lightgreen;
+    background-color: lightgreen;
+}
+#yellowInside{
+    margin: 1px auto;
+    width: 65px;
+    height: 65px;
+    border-radius: 50%;
+    border-style: solid;
+    color: yellow;
+    background-color:yellow;
+}
+#redInside{
+    margin: 1px auto;
+    width: 65px;
+    height: 65px;
+    border-radius: 50%;
+    border-style: solid;
+    color: red;
+    background-color: red;
+}
+#bottom{
+    padding: 5px;
+    margin-left: 25px;
+    height: 300px;
+    width: 50px;
+    border-style: solid;
+    background-color: lightblue;
+}

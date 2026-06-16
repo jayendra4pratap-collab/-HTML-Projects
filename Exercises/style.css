@@ -1,0 +1,31 @@
+*{
+    padding: 0px;
+    margin: 0px;
+}
+#one {
+    font-size: 10px;
+}
+#two {
+    font-size: 20px;
+}
+#haet{
+    line-height: 20px;
+    text-transform: uppercase;
+}
+div{
+    /*border-width: 3px;
+    border-style: dashed;
+    border-color:blue;*/
+    border : 4px solid blue;
+    
+    text-align: right;
+}
+h1{
+    border-style: solid;
+    border-radius: 15px;
+    width: 250px;
+    height: 45px;
+    background-color: chartreuse;
+    text-align: center;
+    padding-top: 10px;
+}
